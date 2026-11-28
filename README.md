@@ -15,4 +15,4 @@ I don't care of scratch anymore
 
 
 
-<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvgZO_wQLrhZZ2a0lH240xUV4aH_V82nzBI6ff_g1KAA&amp;s=10" alt="Tiktok is a meme-generating machine – Tri-Color Times"/>![Uploading image.png…]()
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvgZO_wQLrhZZ2a0lH240xUV4aH_V82nzBI6ff_g1KAA&amp;s=10" alt="Tiktok is a meme-generating machine – Tri-Color Times"/>!
